@@ -20,6 +20,9 @@ A modern and responsive landing page built using **HTML** and **CSS**. This proj
 - CSS3
 - Ionicons
 
+## 🛠️ quick visit
+- https://kktdroid52.github.io/Web-Design-Course-Landing-Page/
+
 ## 📸 Screenshot
 
 Add a screenshot here after uploading your project.
