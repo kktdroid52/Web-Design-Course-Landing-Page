@@ -178,7 +178,7 @@ ul li a:hover{
 .form{
     width: 250px;
     height: 380px;
-    background: rgba(0,0,0,.65);
+    background: rgba(0,0,0,.31);
     backdrop-filter: blur(8px);
     position: absolute;
     top: -20px;
