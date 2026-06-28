@@ -25,9 +25,7 @@ A modern and responsive landing page built using **HTML** and **CSS**. This proj
 
 ## 📸 Screenshot
 
-Add a screenshot here after uploading your project.
 
-Example:
 
 ![Website Preview](screenshot.png)
 
